@@ -15,3 +15,18 @@ Github Link: [https://github.com/UMKC-APL-WebMobileProgramming/ICP9-tdctkz](http
 * In all the xml files : In order to display the required fields on the mobile application, I have dragged and dropped customer name, buttons, checkboxes, radio buttons into the layout and constrained them so that all fields will be properly centered.
 
 *
+
+Source code:
+[MainActivity.java](https://github.com/tdctkz/Mobile_ICP9/blob/main/sources/MyOrder/app/src/main/java/com/example/vijaya/myorder/MainActivity.java)
+
+[order.java](https://github.com/tdctkz/Mobile_ICP9/blob/main/sources/MyOrder/app/src/main/java/com/example/vijaya/myorder/order.java)
+
+[summary.java](https://github.com/tdctkz/Mobile_ICP9/blob/main/sources/MyOrder/app/src/main/java/com/example/vijaya/myorder/summary.java)
+
+Output:
+![](https://github.com/tdctkz/Mobile_ICP9/blob/main/documents/output1.png)
+![](https://github.com/tdctkz/Mobile_ICP9/blob/main/documents/output2.png)
+![](https://github.com/tdctkz/Mobile_ICP9/blob/main/documents/output3.png)
+![](https://github.com/tdctkz/Mobile_ICP9/blob/main/documents/output4.png)
+![](https://github.com/tdctkz/Mobile_ICP9/blob/main/documents/output5.png)
+![](https://github.com/tdctkz/Mobile_ICP9/blob/main/documents/output6.png)
