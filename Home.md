@@ -10,7 +10,7 @@ Github Link: [https://github.com/UMKC-APL-WebMobileProgramming/ICP9-tdctkz](http
 
 * First I created 3 Empty Activities and each activity consist of files with extensions .java and .xml
 
-* One of the empty activity is used for Main page(MainActivity.java, activity_main.xml), order page(order.java, activity_order.xml) and the last one is used for Summary page(summary.java, activity_summary.xml).
+* One of the empty activity is used for Main page([MainActivity.java](https://github.com/tdctkz/Mobile_ICP9/blob/main/sources/MyOrder/app/src/main/java/com/example/vijaya/myorder/MainActivity.java), [activity_main.xml](https://github.com/tdctkz/Mobile_ICP9/blob/main/sources/MyOrder/app/src/main/res/layout/activity_main.xml)), order page([order.java](https://github.com/tdctkz/Mobile_ICP9/blob/main/sources/MyOrder/app/src/main/java/com/example/vijaya/myorder/order.java), [activity_order.xml](https://github.com/tdctkz/Mobile_ICP9/blob/main/sources/MyOrder/app/src/main/res/layout/activity_order.xml)) and the last one is used for Summary page([summary.java](https://github.com/tdctkz/Mobile_ICP9/blob/main/sources/MyOrder/app/src/main/java/com/example/vijaya/myorder/summary.java), [activity_summary.xml](https://github.com/tdctkz/Mobile_ICP9/blob/main/sources/MyOrder/app/src/main/res/layout/activity_summary.xml)).
 
 * In all the xml files : In order to display the required fields on the mobile application, I have dragged and dropped customer name, buttons, checkboxes, radio buttons into the layout and constrained them so that all fields will be properly centered.
 
