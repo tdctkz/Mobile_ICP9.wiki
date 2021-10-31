@@ -17,12 +17,18 @@ Github Link: [https://github.com/UMKC-APL-WebMobileProgramming/ICP9-tdctkz](http
 *
 
 Source code:
+
 [MainActivity.java](https://github.com/tdctkz/Mobile_ICP9/blob/main/sources/MyOrder/app/src/main/java/com/example/vijaya/myorder/MainActivity.java)
 
 [order.java](https://github.com/tdctkz/Mobile_ICP9/blob/main/sources/MyOrder/app/src/main/java/com/example/vijaya/myorder/order.java)
 
 [summary.java](https://github.com/tdctkz/Mobile_ICP9/blob/main/sources/MyOrder/app/src/main/java/com/example/vijaya/myorder/summary.java)
 
+[activity_main.xml](https://github.com/tdctkz/Mobile_ICP9/blob/main/sources/MyOrder/app/src/main/res/layout/activity_main.xml)
+
+[activity_order.xml](https://github.com/tdctkz/Mobile_ICP9/blob/main/sources/MyOrder/app/src/main/res/layout/activity_order.xml)
+
+[activity_summary.xml](https://github.com/tdctkz/Mobile_ICP9/blob/main/sources/MyOrder/app/src/main/res/layout/activity_summary.xml)
 Output:
 ![](https://github.com/tdctkz/Mobile_ICP9/blob/main/documents/output1.png)
 ![](https://github.com/tdctkz/Mobile_ICP9/blob/main/documents/output2.png)
