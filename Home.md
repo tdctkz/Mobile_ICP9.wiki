@@ -32,9 +32,17 @@ Github Link: [https://github.com/UMKC-APL-WebMobileProgramming/ICP9-tdctkz](http
 
 ## [Output](https://github.com/tdctkz/Mobile_ICP9/tree/main/documents)
 
+Main Activity page
 ![](https://github.com/tdctkz/Mobile_ICP9/blob/main/documents/output1.png)
+
 ![](https://github.com/tdctkz/Mobile_ICP9/blob/main/documents/output2.png)
+
+Order summary page
 ![](https://github.com/tdctkz/Mobile_ICP9/blob/main/documents/output3.png)
-![](https://github.com/tdctkz/Mobile_ICP9/blob/main/documents/output4.png)
+
 ![](https://github.com/tdctkz/Mobile_ICP9/blob/main/documents/output5.png)
+
+Send a receipt to customer's email
+![](https://github.com/tdctkz/Mobile_ICP9/blob/main/documents/output4.png)
+
 ![](https://github.com/tdctkz/Mobile_ICP9/blob/main/documents/output6.png)
