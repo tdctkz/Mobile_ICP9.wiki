@@ -16,7 +16,7 @@ Github Link: [https://github.com/UMKC-APL-WebMobileProgramming/ICP9-tdctkz](http
 
 * In all the xml files : In order to display the required fields on the mobile application, I have dragged and dropped customer name, buttons, checkboxes, radio buttons into the layout and constrained them so that all fields will be properly centered.
 
-* Next, the MainActivity.java file is used. This is where majority of the coding will be since this is what users would see upon starting up the app. To create an email function using intents, we must first create the email intent. The code Intent e_intent = new Intent(Intent.ACTION_SEND) will allow you to create an intent with the goal of sending an email. 
+* Next, the MainActivity.java file is used. This is where majority of the coding will be since this is what users would see upon starting up the app. To create an email function using intents, I first create the email intent. The code Intent e_intent = new Intent(Intent.ACTION_SEND) will allow you to create an intent with the goal of sending an email. 
 
 ## [Sources code](https://github.com/tdctkz/Mobile_ICP9/tree/main/sources/MyOrder)
 
